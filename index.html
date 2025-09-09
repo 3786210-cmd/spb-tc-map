@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_bbe67cc51d8fb57d9dc811bd3b55daed {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.fullscreen/1.4.2/Control.FullScreen.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.fullscreen/1.4.2/Control.FullScreen.min.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_bbe67cc51d8fb57d9dc811bd3b55daed" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_bbe67cc51d8fb57d9dc811bd3b55daed = L.map(
+                "map_bbe67cc51d8fb57d9dc811bd3b55daed",
+                {
+                    center: [59.94, 30.31],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 10,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+            L.control.scale().addTo(map_bbe67cc51d8fb57d9dc811bd3b55daed);
+
+            
+
+        
+    
+            var tile_layer_8efaf15dcfddc0abaae06954100bec0f = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_bbe67cc51d8fb57d9dc811bd3b55daed);
+        
+    
+            L.control.fullscreen(
+                {"forceSeparateButton": false, "position": "topleft", "title": "Full Screen", "titleCancel": "Exit Full Screen"}
+            ).addTo(map_bbe67cc51d8fb57d9dc811bd3b55daed);
+        
+    
+            var feature_group_34e99f4cdc9ab2327025d3ddbd5b452c = L.featureGroup(
+                {}
+            ).addTo(map_bbe67cc51d8fb57d9dc811bd3b55daed);
+        
+    
+            var marker_cluster_2735f51ec0232388df17d21069037a8a = L.markerClusterGroup(
+                {}
+            );
+            feature_group_34e99f4cdc9ab2327025d3ddbd5b452c.addLayer(marker_cluster_2735f51ec0232388df17d21069037a8a);
+        
+    
+            var marker_a9a7a928354d92464c07106013ed5191 = L.marker(
+                [60.002, 30.296],
+                {}
+            ).addTo(marker_cluster_2735f51ec0232388df17d21069037a8a);
+        
+    
+            var icon_a4ef3784fa1e97cf4d6f97c521377c70 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_a9a7a928354d92464c07106013ed5191.setIcon(icon_a4ef3784fa1e97cf4d6f97c521377c70);
+        
+    
+        var popup_340cbd05fc6d362352926b26ca6e521f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_46cefdd62f2bbb42f3a7085a7b585c7b = $(`<div id="html_46cefdd62f2bbb42f3a7085a7b585c7b" style="width: 100.0%; height: 100.0%;">     <b>МФТРК HOLLYWOOD (ТРК «Голливуд»)</b><br>     <i>Статус:</i> запуск: сентябрь 2025<br>     <i>Тип:</i> МФТРК<br>     <i>Оценочная площадь:</i> 60 000 м²<br>     <i>Адрес/локация:</i> Коломяжский пр., 20–22 (м. Пионерская)<br>     <i>Заметки:</i> Крупнейший ввод 2025 года     <br><i>Источники:</i><br><a href="https://www.malls.ru/rus/news/kogda-otkroetsya-gollivud-nazvana-data-zapuska-krupneyshego-trk-sankt-peterburga.shtml" target="_blank">https://www.malls.ru/rus/news/kogda-otkroetsya-gollivud-nazvana-data-zapuska-krupneyshego-trk-sankt-peterburga.shtml</a><br><a href="https://www.l1-stroy.ru/PressDetail?id=1579" target="_blank">https://www.l1-stroy.ru/PressDetail?id=1579</a>     </div>`)[0];
+            popup_340cbd05fc6d362352926b26ca6e521f.setContent(html_46cefdd62f2bbb42f3a7085a7b585c7b);
+        
+
+        marker_a9a7a928354d92464c07106013ed5191.bindPopup(popup_340cbd05fc6d362352926b26ca6e521f)
+        ;
+
+        
+    
+    
+            marker_a9a7a928354d92464c07106013ed5191.bindTooltip(
+                `<div>
+                     МФТРК HOLLYWOOD (ТРК «Голливуд»)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4c6c473576e2f1fd57a2dcf39c47e2c5 = L.marker(
+                [60.05, 30.459],
+                {}
+            ).addTo(marker_cluster_2735f51ec0232388df17d21069037a8a);
+        
+    
+            var icon_9517f2c0d87778c9b6727327540c1c98 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_4c6c473576e2f1fd57a2dcf39c47e2c5.setIcon(icon_9517f2c0d87778c9b6727327540c1c98);
+        
+    
+        var popup_52c9f182b9fb56cea4ad706c6cd8dde4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6ebc34eaddea92d53aa22bbbd38863c1 = $(`<div id="html_6ebc34eaddea92d53aa22bbbd38863c1" style="width: 100.0%; height: 100.0%;">     <b>ТРК «Небо», Мурино</b><br>     <i>Статус:</i> открыт 2025<br>     <i>Тип:</i> ТРК<br>     <i>Оценочная площадь:</i> 25 700 м²<br>     <i>Адрес/локация:</i> Мурино, Романовская ул., 1/31<br>     <i>Заметки:</i> Ориентация на плотную жилую застройку     <br><i>Источники:</i><br><a href="https://www.tvspb.ru/news/2025/08/15/peterburg-i-lenoblast-stali-liderami-po-vvodu-novyh-torgovyh-czentrov-v-pervoj-polovine-2025-goda" target="_blank">https://www.tvspb.ru/news/2025/08/15/peterburg-i-lenoblast-stali-liderami-po-vvodu-novyh-torgovyh-czentrov-v-pervoj-polovine-2025-goda</a>     </div>`)[0];
+            popup_52c9f182b9fb56cea4ad706c6cd8dde4.setContent(html_6ebc34eaddea92d53aa22bbbd38863c1);
+        
+
+        marker_4c6c473576e2f1fd57a2dcf39c47e2c5.bindPopup(popup_52c9f182b9fb56cea4ad706c6cd8dde4)
+        ;
+
+        
+    
+    
+            marker_4c6c473576e2f1fd57a2dcf39c47e2c5.bindTooltip(
+                `<div>
+                     ТРК «Небо», Мурино
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_7911b1c706953afb9a89d31df3ad2839 = L.marker(
+                [60.055, 30.455],
+                {}
+            ).addTo(marker_cluster_2735f51ec0232388df17d21069037a8a);
+        
+    
+            var icon_470dc286bbc8aab80f555b2e2ce62970 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_7911b1c706953afb9a89d31df3ad2839.setIcon(icon_470dc286bbc8aab80f555b2e2ce62970);
+        
+    
+        var popup_c8d7354a9a375be44f39e0bc1bb84104 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_87ecca93ed365e70e5a109c678599a52 = $(`<div id="html_87ecca93ed365e70e5a109c678599a52" style="width: 100.0%; height: 100.0%;">     <b>ТРК «Парк Молл», Мурино</b><br>     <i>Статус:</i> открыт 2025<br>     <i>Тип:</i> ТРК<br>     <i>Оценочная площадь:</i> 35 000 м²<br>     <i>Адрес/локация:</i> Мурино (точный адрес уточняется)<br>     <i>Заметки:</i> Окружной ТРК рядом с Девяткино     <br><i>Источники:</i><br><a href="https://www.tvspb.ru/news/2025/08/15/peterburg-i-lenoblast-stali-liderami-po-vvodu-novyh-torgovyh-czentrov-v-pervoj-polovine-2025-goda" target="_blank">https://www.tvspb.ru/news/2025/08/15/peterburg-i-lenoblast-stali-liderami-po-vvodu-novyh-torgovyh-czentrov-v-pervoj-polovine-2025-goda</a>     </div>`)[0];
+            popup_c8d7354a9a375be44f39e0bc1bb84104.setContent(html_87ecca93ed365e70e5a109c678599a52);
+        
+
+        marker_7911b1c706953afb9a89d31df3ad2839.bindPopup(popup_c8d7354a9a375be44f39e0bc1bb84104)
+        ;
+
+        
+    
+    
+            marker_7911b1c706953afb9a89d31df3ad2839.bindTooltip(
+                `<div>
+                     ТРК «Парк Молл», Мурино
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_397313b0ab4e6f786f6ea93bc52dfbc6 = L.marker(
+                [60.061, 30.462],
+                {}
+            ).addTo(marker_cluster_2735f51ec0232388df17d21069037a8a);
+        
+    
+            var icon_9614df57f7e2389c9147e24f60a8ee3f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_397313b0ab4e6f786f6ea93bc52dfbc6.setIcon(icon_9614df57f7e2389c9147e24f60a8ee3f);
+        
+    
+        var popup_4133cfbc02a5a9a79d7ee978187e859e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_1a1ed31370ebd14bea1c917d09a9580a = $(`<div id="html_1a1ed31370ebd14bea1c917d09a9580a" style="width: 100.0%; height: 100.0%;">     <b>ТРЦ «ЭкоПарк», Мурино (2–3 очереди)</b><br>     <i>Статус:</i> строится; ввод: конец 2025<br>     <i>Тип:</i> ТРЦ<br>     <i>Оценочная площадь:</i> 25 000 м²<br>     <i>Адрес/локация:</i> Мурино, Охтинская аллея, 9<br>     <i>Заметки:</i> Планируются акватермальный курорт, кинотеатр, развлечения     <br><i>Источники:</i><br><a href="https://www.rbc.ru/spb_sz/15/09/2024/66e2d50f9a7947339b51a064" target="_blank">https://www.rbc.ru/spb_sz/15/09/2024/66e2d50f9a7947339b51a064</a>     </div>`)[0];
+            popup_4133cfbc02a5a9a79d7ee978187e859e.setContent(html_1a1ed31370ebd14bea1c917d09a9580a);
+        
+
+        marker_397313b0ab4e6f786f6ea93bc52dfbc6.bindPopup(popup_4133cfbc02a5a9a79d7ee978187e859e)
+        ;
+
+        
+    
+    
+            marker_397313b0ab4e6f786f6ea93bc52dfbc6.bindTooltip(
+                `<div>
+                     ТРЦ «ЭкоПарк», Мурино (2–3 очереди)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_ba97870a8117b1d17a653abc52b615b6 = L.marker(
+                [60.021, 30.2],
+                {}
+            ).addTo(marker_cluster_2735f51ec0232388df17d21069037a8a);
+        
+    
+            var icon_38214f770a788a3ffe81b86fdeda512a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_ba97870a8117b1d17a653abc52b615b6.setIcon(icon_38214f770a788a3ffe81b86fdeda512a);
+        
+    
+        var popup_bf4e6f9e26b1ac98c03f524ee11b21a1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2bd0c1fabf5a974d3fa1fbadd785487b = $(`<div id="html_2bd0c1fabf5a974d3fa1fbadd785487b" style="width: 100.0%; height: 100.0%;">     <b>ТЦ «Ю’Молл», Юнтолово</b><br>     <i>Статус:</i> строится; этап 1 — весна 2026<br>     <i>Тип:</i> ТЦ<br>     <i>Оценочная площадь:</i> 5 450 м²<br>     <i>Адрес/локация:</i> Пересечение Юнтоловского и Гладышевского пр., Приморский р-н<br>     <i>Заметки:</i> 2 корпуса, гастродвор, фитнес, благоустройство     <br><i>Источники:</i><br><a href="https://xn--80aapampemcchfmo7a3c9ehj.xn--p1ai/news/v-sankt-peterburge-nachali-stroitelstvo-torgovogo-tsentra/" target="_blank">https://xn--80aapampemcchfmo7a3c9ehj.xn--p1ai/news/v-sankt-peterburge-nachali-stroitelstvo-torgovogo-tsentra/</a>     </div>`)[0];
+            popup_bf4e6f9e26b1ac98c03f524ee11b21a1.setContent(html_2bd0c1fabf5a974d3fa1fbadd785487b);
+        
+
+        marker_ba97870a8117b1d17a653abc52b615b6.bindPopup(popup_bf4e6f9e26b1ac98c03f524ee11b21a1)
+        ;
+
+        
+    
+    
+            marker_ba97870a8117b1d17a653abc52b615b6.bindTooltip(
+                `<div>
+                     ТЦ «Ю’Молл», Юнтолово
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b822efc8f33734eaad3913b08d9f1667 = L.marker(
+                [59.769, 30.09],
+                {}
+            ).addTo(marker_cluster_2735f51ec0232388df17d21069037a8a);
+        
+    
+            var icon_5bf46a7c649a686ba5ded3d04661a830 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_b822efc8f33734eaad3913b08d9f1667.setIcon(icon_5bf46a7c649a686ba5ded3d04661a830);
+        
+    
+        var popup_75e7b344254c3a528a8dc8baadcea7c6 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_11369cfaa43670219a4fcdb636ffbe04 = $(`<div id="html_11369cfaa43670219a4fcdb636ffbe04" style="width: 100.0%; height: 100.0%;">     <b>ТРК «Лунапарк», Новогорелово</b><br>     <i>Статус:</i> строится<br>     <i>Тип:</i> ТРК<br>     <i>Оценочная площадь:</i> 14 000 м²<br>     <i>Адрес/локация:</i> Новогорелово, Красносельский район<br>     <i>Заметки:</i> Семейно‑развлекательный формат; якоря: продуктовый, фитнес     <br><i>Источники:</i><br><a href="https://www.malls.ru/rus/news/torgovyy-tsentr-lunapark-otkroetsya-v-sankt-peterburge-v-2024-godu.shtml" target="_blank">https://www.malls.ru/rus/news/torgovyy-tsentr-lunapark-otkroetsya-v-sankt-peterburge-v-2024-godu.shtml</a>     </div>`)[0];
+            popup_75e7b344254c3a528a8dc8baadcea7c6.setContent(html_11369cfaa43670219a4fcdb636ffbe04);
+        
+
+        marker_b822efc8f33734eaad3913b08d9f1667.bindPopup(popup_75e7b344254c3a528a8dc8baadcea7c6)
+        ;
+
+        
+    
+    
+            marker_b822efc8f33734eaad3913b08d9f1667.bindTooltip(
+                `<div>
+                     ТРК «Лунапарк», Новогорелово
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0e6c0f8a97ccfc4c16c1ff30e8da0d5c = L.marker(
+                [59.8, 30.1],
+                {}
+            ).addTo(marker_cluster_2735f51ec0232388df17d21069037a8a);
+        
+    
+            var icon_6e516227b381b979c6a7f3d70ca8c2c2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_0e6c0f8a97ccfc4c16c1ff30e8da0d5c.setIcon(icon_6e516227b381b979c6a7f3d70ca8c2c2);
+        
+    
+        var popup_5e49e07e7aaf97863ebb1874b318ac04 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_de430f9962b6208e4c69b880799ae5dd = $(`<div id="html_de430f9962b6208e4c69b880799ae5dd" style="width: 100.0%; height: 100.0%;">     <b>ТЦ в ЖК «Солнечный город»</b><br>     <i>Статус:</i> план/строится; запуск 2025<br>     <i>Тип:</i> ТЦ<br>     <i>Оценочная площадь:</i> 5 000 м²<br>     <i>Адрес/локация:</i> Красносельский р-н, ЖК «Солнечный город»<br>     <i>Заметки:</i> GLA ~3,8 тыс. м²     <br><i>Источники:</i><br><a href="https://www.dp.ru/a/2025/03/28/vvod-torgovih-centrov-v-peterburge" target="_blank">https://www.dp.ru/a/2025/03/28/vvod-torgovih-centrov-v-peterburge</a>     </div>`)[0];
+            popup_5e49e07e7aaf97863ebb1874b318ac04.setContent(html_de430f9962b6208e4c69b880799ae5dd);
+        
+
+        marker_0e6c0f8a97ccfc4c16c1ff30e8da0d5c.bindPopup(popup_5e49e07e7aaf97863ebb1874b318ac04)
+        ;
+
+        
+    
+    
+            marker_0e6c0f8a97ccfc4c16c1ff30e8da0d5c.bindTooltip(
+                `<div>
+                     ТЦ в ЖК «Солнечный город»
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_af434ca89030cbe12d725f0731a02a84 = L.marker(
+                [59.778, 30.185],
+                {}
+            ).addTo(marker_cluster_2735f51ec0232388df17d21069037a8a);
+        
+    
+            var icon_b1ebb41da2979762935250f21ac4de08 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_af434ca89030cbe12d725f0731a02a84.setIcon(icon_b1ebb41da2979762935250f21ac4de08);
+        
+    
+        var popup_bebad18d6f7e188ead970953cc4d49a1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d458e64c635ebd3c9f663652275bed7c = $(`<div id="html_d458e64c635ebd3c9f663652275bed7c" style="width: 100.0%; height: 100.0%;">     <b>ТЦ в Новоселье</b><br>     <i>Статус:</i> планируется; ввод ~2027<br>     <i>Тип:</i> ТЦ<br>     <i>Оценочная площадь:</i> 10 000 м²<br>     <i>Адрес/локация:</i> п. Новоселье, ЛО<br>     <i>Заметки:</i> Один из двух заявленных проектов в локации Новоселье/Горелово     <br><i>Источники:</i><br><a href="https://nsp.ru/40812-pod-peterburgom-xotyat-postroit-eshhe-dva-torgovyx-centra" target="_blank">https://nsp.ru/40812-pod-peterburgom-xotyat-postroit-eshhe-dva-torgovyx-centra</a>     </div>`)[0];
+            popup_bebad18d6f7e188ead970953cc4d49a1.setContent(html_d458e64c635ebd3c9f663652275bed7c);
+        
+
+        marker_af434ca89030cbe12d725f0731a02a84.bindPopup(popup_bebad18d6f7e188ead970953cc4d49a1)
+        ;
+
+        
+    
+    
+            marker_af434ca89030cbe12d725f0731a02a84.bindTooltip(
+                `<div>
+                     ТЦ в Новоселье
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1a36c809e7c9de62b07990818d1b216d = L.marker(
+                [59.74, 30.135],
+                {}
+            ).addTo(marker_cluster_2735f51ec0232388df17d21069037a8a);
+        
+    
+            var icon_7c2ccd2cb680d13331285d434e9c1d90 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_1a36c809e7c9de62b07990818d1b216d.setIcon(icon_7c2ccd2cb680d13331285d434e9c1d90);
+        
+    
+        var popup_8e4de331b457975bd840f743b9a87a36 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_486258d6cedeb74a610c848d635f002a = $(`<div id="html_486258d6cedeb74a610c848d635f002a" style="width: 100.0%; height: 100.0%;">     <b>ТЦ в Горелово</b><br>     <i>Статус:</i> планируется; ввод ~2027<br>     <i>Тип:</i> ТЦ<br>     <i>Оценочная площадь:</i> 10 000 м²<br>     <i>Адрес/локация:</i> Горелово, Красносельский р-н<br>     <i>Заметки:</i> Параллельный проект к Новоселье     <br><i>Источники:</i><br><a href="https://nsp.ru/40812-pod-peterburgom-xotyat-postroit-eshhe-dva-torgovyx-centra" target="_blank">https://nsp.ru/40812-pod-peterburgom-xotyat-postroit-eshhe-dva-torgovyx-centra</a>     </div>`)[0];
+            popup_8e4de331b457975bd840f743b9a87a36.setContent(html_486258d6cedeb74a610c848d635f002a);
+        
+
+        marker_1a36c809e7c9de62b07990818d1b216d.bindPopup(popup_8e4de331b457975bd840f743b9a87a36)
+        ;
+
+        
+    
+    
+            marker_1a36c809e7c9de62b07990818d1b216d.bindTooltip(
+                `<div>
+                     ТЦ в Горелово
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1e456818be06b794de0bb7513930072e = L.marker(
+                [59.9896, 30.2136],
+                {}
+            ).addTo(marker_cluster_2735f51ec0232388df17d21069037a8a);
+        
+    
+            var icon_9974b153643fe176dfd1916070bd3d39 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "shopping-cart", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_1e456818be06b794de0bb7513930072e.setIcon(icon_9974b153643fe176dfd1916070bd3d39);
+        
+    
+        var popup_3193101d2ac0cc81951d1721de8a676a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a6846c23bcc4582c5ae3e9f466428170 = $(`<div id="html_a6846c23bcc4582c5ae3e9f466428170" style="width: 100.0%; height: 100.0%;">     <b>ТРК «Питерлэнд» → перепрофилирование</b><br>     <i>Статус:</i> обсуждение/план реконструкции<br>     <i>Тип:</i> ТРК → гостиница<br>     <i>Оценочная площадь:</i> —<br>     <i>Адрес/локация:</i> Приморский р-н, Парк 300‑летия<br>     <i>Заметки:</i> Смена функции ТРК; индикатор тренда     <br><i>Источники:</i><br><a href="https://www.dp.ru/a/2025/09/08/trk-piterljend-mogut-rekonstruirovat" target="_blank">https://www.dp.ru/a/2025/09/08/trk-piterljend-mogut-rekonstruirovat</a>     </div>`)[0];
+            popup_3193101d2ac0cc81951d1721de8a676a.setContent(html_a6846c23bcc4582c5ae3e9f466428170);
+        
+
+        marker_1e456818be06b794de0bb7513930072e.bindPopup(popup_3193101d2ac0cc81951d1721de8a676a)
+        ;
+
+        
+    
+    
+            marker_1e456818be06b794de0bb7513930072e.bindTooltip(
+                `<div>
+                     ТРК «Питерлэнд» → перепрофилирование
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_0401e6679be487ff594e341f96728ee0 = L.featureGroup(
+                {}
+            ).addTo(map_bbe67cc51d8fb57d9dc811bd3b55daed);
+        
+    
+            var marker_cluster_c4cf245c9163b18522c7144caf86a8d8 = L.markerClusterGroup(
+                {}
+            );
+            feature_group_0401e6679be487ff594e341f96728ee0.addLayer(marker_cluster_c4cf245c9163b18522c7144caf86a8d8);
+        
+    
+            var marker_60f8a28114ce47594716944f58df276c = L.marker(
+                [60.159, 30.516],
+                {}
+            ).addTo(marker_cluster_c4cf245c9163b18522c7144caf86a8d8);
+        
+    
+            var icon_3bd147e4b03440cde9c98896807c8459 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_60f8a28114ce47594716944f58df276c.setIcon(icon_3bd147e4b03440cde9c98896807c8459);
+        
+    
+        var popup_606168a53b2e85e885db1cea316396f0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5ec9542d1b5abf9d5a8836898526ea4e = $(`<div id="html_5ec9542d1b5abf9d5a8836898526ea4e" style="width: 100.0%; height: 100.0%;">     <b>ЗУ в Токсово (покупка девелопером)</b><br>     <i>Статус:</i> земельная сделка<br>     <i>Тип:</i> ЗУ под коммерцию<br>     <i>Оценочная площадь:</i> —<br>     <i>Адрес/локация:</i> Токсово, Всеволожский р-н<br>     <i>Заметки:</i> Потенциал под ТЦ/КОМЕРЦ; на ранней стадии     <br><i>Источники:</i><br><a href="https://www.dp.ru/a/2025/01/24/kompanija-deputata-peterburgskogo" target="_blank">https://www.dp.ru/a/2025/01/24/kompanija-deputata-peterburgskogo</a>     </div>`)[0];
+            popup_606168a53b2e85e885db1cea316396f0.setContent(html_5ec9542d1b5abf9d5a8836898526ea4e);
+        
+
+        marker_60f8a28114ce47594716944f58df276c.bindPopup(popup_606168a53b2e85e885db1cea316396f0)
+        ;
+
+        
+    
+    
+            marker_60f8a28114ce47594716944f58df276c.bindTooltip(
+                `<div>
+                     ЗУ в Токсово (покупка девелопером)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9003264576e5ab5588ac00d1cbfa0b6f = L.marker(
+                [59.848, 30.16],
+                {}
+            ).addTo(marker_cluster_c4cf245c9163b18522c7144caf86a8d8);
+        
+    
+            var icon_e6b2c9901c9aedbdd73d13fcd6a8e40e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "map-marker", "iconColor": "white", "markerColor": "green", "prefix": "fa"}
+            );
+            marker_9003264576e5ab5588ac00d1cbfa0b6f.setIcon(icon_e6b2c9901c9aedbdd73d13fcd6a8e40e);
+        
+    
+        var popup_97b1e68b082fa658b10d239ac0a4f791 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6539c356e15c3673d3ae4dae136a4966 = $(`<div id="html_6539c356e15c3673d3ae4dae136a4966" style="width: 100.0%; height: 100.0%;">     <b>«Балтийская жемчужина» — коммерческие очереди</b><br>     <i>Статус:</i> долгосрочное развитие<br>     <i>Тип:</i> Многофункциональная зона<br>     <i>Оценочная площадь:</i> —<br>     <i>Адрес/локация:</i> Красносельский р-н, побережье Финского залива<br>     <i>Заметки:</i> Крупные коммерческие площади (ТРЦ/гостиницы) в рамках проекта     <br><i>Источники:</i><br><a href="https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D1%82%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%B6%D0%B5%D0%BC%D1%87%D1%83%D0%B6%D0%B8%D0%BD%D0%B0" target="_blank">https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%BB%D1%82%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%B6%D0%B5%D0%BC%D1%87%D1%83%D0%B6%D0%B8%D0%BD%D0%B0</a>     </div>`)[0];
+            popup_97b1e68b082fa658b10d239ac0a4f791.setContent(html_6539c356e15c3673d3ae4dae136a4966);
+        
+
+        marker_9003264576e5ab5588ac00d1cbfa0b6f.bindPopup(popup_97b1e68b082fa658b10d239ac0a4f791)
+        ;
+
+        
+    
+    
+            marker_9003264576e5ab5588ac00d1cbfa0b6f.bindTooltip(
+                `<div>
+                     «Балтийская жемчужина» — коммерческие очереди
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var layer_control_41d63057a6be4f3dfe900136b93c13d1 = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_8efaf15dcfddc0abaae06954100bec0f,
+                },
+                overlays :  {
+                    "\u0422\u0426: \u0441\u0442\u0440\u043e\u044f\u0442\u0441\u044f/\u0432\u0432\u043e\u0434\u044f\u0442\u0441\u044f" : feature_group_34e99f4cdc9ab2327025d3ddbd5b452c,
+                    "\u0417\u0435\u043c\u0435\u043b\u044c\u043d\u044b\u0435 \u0443\u0447\u0430\u0441\u0442\u043a\u0438/\u0441\u0434\u0435\u043b\u043a\u0438" : feature_group_0401e6679be487ff594e341f96728ee0,
+                },
+            };
+            L.control.layers(
+                layer_control_41d63057a6be4f3dfe900136b93c13d1.base_layers,
+                layer_control_41d63057a6be4f3dfe900136b93c13d1.overlays,
+                {"autoZIndex": true, "collapsed": false, "position": "topright"}
+            ).addTo(map_bbe67cc51d8fb57d9dc811bd3b55daed);
+        
+</script>
+</html>
